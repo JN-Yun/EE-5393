@@ -1,2 +1,1 @@
-# EE-5393
-EE 5393 HW Repository
+# EE5393 HW Repository
